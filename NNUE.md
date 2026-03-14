@@ -1,8 +1,8 @@
-NNUE files are currently served through [Google Drive](https://drive.google.com/drive/folders/1d4HROM-7nbSpkQGt4e4TMEcmcVa00XoE?usp=sharing), which contains all past NNUE files, as well as a brief document with an overview of all past changes. In versions with incbin (July 15, 2024), a NNUE net will be directly embedded into the Prolix executable, and is used by default. 
+NNUE files are currently served through [Google Drive](https://drive.google.com/drive/folders/1d4HROM-7nbSpkQGt4e4TMEcmcVa00XoE?usp=sharing), which contains all past NNUE files, as well as a brief document with an overview of all past changes. In versions with incbin (since July 15, 2024), a NNUE net will be directly embedded into the Prolix executable, and is used by default. 
 
 ## Compatibility between Prolix versions
 
-Prolix NNUE inference is backwards compatible (with minor code changes), but not forwards compatible. As of the writing of this page, the major cutoffs in architecture support are output buckets (September 2, 2024) and horizontal mirroring/input buckets (February 10, 2025).
+Prolix NNUE inference is backwards compatible (with minor code changes), but not forwards compatible. As of the writing of this page, the major cutoffs in architecture support are output buckets (September 2, 2024), horizontal mirroring/input buckets (February 10, 2025), and multilayer (February 5, 2026).
 
 ## Training and Data Origins
 
@@ -10,4 +10,4 @@ NNUE files have been trained with various versions of [bullet](https://github.co
 
 ## Compatibility with Oranj
 
-Prolix and Oranj currently are both able to support each other's NNUE architectures. Run the [converters](https://github.com/sscg13/Prolix-tools) to translate nets from one format to the other.
+Prolix and Oranj currently are both able to support each other's single layer NNUE architectures. Run the [converters](https://github.com/sscg13/Prolix-tools) to translate nets from one format to the other.

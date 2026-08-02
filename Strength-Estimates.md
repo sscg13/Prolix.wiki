@@ -4,7 +4,7 @@ Estimates have been derived using the CCRL Blitz ratings of [Stormphrax](https:/
 
 | Version | Estimated Elo |
 | :--- | :--- |
-| Prolix dev (at time of writing) | ~3600 |
+| [Prolix 07/15/26](https://github.com/sscg13/Prolix/tree/071526) | ~3620 |
 | [Prolix 10/02/25](https://github.com/sscg13/Prolix/tree/100225) | ~3500 |
 | [Prolix 08/05/25](https://github.com/sscg13/Prolix/tree/080525) | ~3450 |
 | [Prolix 04/08/25](https://github.com/sscg13/Prolix/tree/040825) | ~3350 |
